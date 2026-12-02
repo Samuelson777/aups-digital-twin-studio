@@ -148,7 +148,7 @@ $$\text{CO(NH}_2)_2 + 2\text{H}_2\text{O} \xrightarrow{\text{urease / } \textit{
 ---
 
 ## Repository Structure
-
+```text
 aups-digital-twin-studio/
 ├── index.html                                # Standalone Single-File GitHub Pages App (All-in-One)
 ├── package.json                              # Full-Stack React 18 + Three.js + Vite dependencies
@@ -172,7 +172,7 @@ aups-digital-twin-studio/
 └── functions/
 └── mesh-master-ai/
 └── index.ts                      # Serverless Deno edge function for AI mesh verification
-
+```
 ---
 
 ## Installation & Deployment Guide
