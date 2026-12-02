@@ -4,7 +4,7 @@
 
 **Author:** SAMUELSON G
 
-[![Hugging Face](https://img.shields.io/badge/Aethelgard%20Universal%20Planetary%20System-%000000.svg?style=plastic&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Samuelson77/aups-digital-twin-studio)
+[![Hugging Face](https://img.shields.io/badge/Aethelgard%20Universal%20Planetary%20System-%FF0000.svg?style=plastic&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Samuelson77/aups-digital-twin-studio)
 
 [![Hugging Face](https://img.shields.io/badge/Aethelgard%20Universal%20Planetary%20System-%FF00FF.svg?style=plastic&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Samuelson77/aups-digital-twin)
 
