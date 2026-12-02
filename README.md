@@ -20,8 +20,7 @@ The primary objective of this project is to design, simulate, and verify a **100
 | --- | --- | --- | --- |
 | Primary Interplanetary Propulsion | Chemical rockets limited by low exhaust velocity and high fuel mass | Direct Fusion Drive (DFD) + 8-Ring HTS Z-Pinch MIF + Li-6 Liner + NTP/VASIMR | Variable Isp: 1,790 s to 60,250 s; >60% Mars transit reduction |
 | Atmospheric Entry & TPS | Brittle ceramic tiles (STS-107 risk) or single-use ablators (PICA) | MEESST High-Temperature Superconductor (HTS) MHD Shield + Noncatalytic C-SiC | Validated to 6 MW plasma power; mitigates 3.21e4 to 8.32e6 W/m^2 flux |
-| Planetary Landing & Mobility | Rigid landing legs prone to tipping on slopes or sinking in dust
- | Actuated 12-DOF/bar Tensegrity Chassis + Helical, Harpoon & Gripper Anchors | Survives >= 15 m/s impact speeds; dynamical CPG rolling locomotion |
+| Planetary Landing & Mobility | Rigid landing legs prone to tipping on slopes or sinking in dust | Actuated 12-DOF/bar Tensegrity Chassis + Helical, Harpoon & Gripper Anchors | Survives >= 15 m/s impact speeds; dynamical CPG rolling locomotion |
 | Extravehicular Activity (EVA) Suit | Gas-pressurized EMU (~130 kg, 11+ layers, high joint pressure work) | 5-Layer Smart-MCP Bio-Suit (Microfluidics + SMA + Rubitherm RT82 + SMP + Kevlar) | 23.0 to 34.3 kPa active compression in 23.7 s; Delta W_p = 0; puncture-safe |
 | Closed-Loop Life Support (ECLSS) | High-maintenance Vapor Compression Distillation (VCD) & resupply | Supercritical Water Oxidation (SCWO) + 120 g Hollow-Fiber RO + Urease-Pt Cell | 98% metabolic water recovery (SCWO); 97% wash-water recovery (RO) |
 | CAD/CAE & Deep Learning Studio | Disconnected desktop CAD/FEA tools with slow manual meshing | React 18 / Three.js WebGL Studio + SMNO-PINN + Serverless Mesh-Master AI | 0 to 500 MPa real-time FEA heatmap; 8 materials; 1 to 10 AI mesh score |
